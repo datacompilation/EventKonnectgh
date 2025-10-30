@@ -1,0 +1,1 @@
+var firebaseConfig = {"apiKey":"AIzaSyCJ85bqnXJPcTPsN3AxQLtmC-XnMfeMYMg","authDomain":"eventskonnectgh-b5e85.firebaseapp.com","projectId":"eventskonnectgh-b5e85","storageBucket":"eventskonnectgh-b5e85.firebasestorage.app","messagingSenderId":"917265185051","appId":"1:917265185051:web:0c4ca11671e17455033bbe","measurementId":"G-0JV2LXELHJ"}
